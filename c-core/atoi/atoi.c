@@ -1,4 +1,5 @@
 
+
 int gm_atoi(const char *str)
 {
 
@@ -11,7 +12,7 @@ int gm_atoi(const char *str)
 		i++;
 	}
 
-	while(str[i] == '-' || str[i] == '+')
+	if(str[i] == '-' || str[i] == '+')
 	{
 		if(str[i] == '-')
 		{
