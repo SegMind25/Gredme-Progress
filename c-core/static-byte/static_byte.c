@@ -1,10 +1,9 @@
 #include <unistd.h>
 
-int	main(int ac, char **av)
+int	main(int argc, char **argv)
 {
-
-	(void)av;
-	(void)ac;
+	(void)argc;
+	(void)argv;
 	write(1, "e\n", 2);
 	return (0);
 }
